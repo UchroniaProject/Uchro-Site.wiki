@@ -14,7 +14,7 @@ Ce guide vise à expliquer comment importer **Uchro-Site** afin de le tester loc
 
 **Félicitations**, vous avez terminé !
 Assurez-vous de:
-1. Compléter la clé secrète dans le fichier .env (voir [Django - Secret Key](https://docs.djangoproject.com/en/5.2/howto/deployment/checklist/#secret-key)).
+1. Créer un fichier .env dans UchroProjet/UchroProject, avec le contenu "SECRET_KEY='your_secret_key'" (voir [Django - Secret Key](https://docs.djangoproject.com/en/5.2/howto/deployment/checklist/#secret-key)).
 2. Relancer le serveur via "python manage.py runserver".
 
 **ATTENTION**
