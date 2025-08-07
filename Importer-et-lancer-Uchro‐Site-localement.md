@@ -2,7 +2,7 @@ Ce guide vise à expliquer comment importer **Uchro-Site** afin de le tester loc
 
 1. Se placer dans le dossier local hébergeant votre projet GitHub (ex: Documents/GitHub/UchroSite). S'il n'existe pas, le créer.
 2. S'assurer que celui-ci est vide (ou, contenant uniquement le .git).
-3. Créer un environnement virtuel: lancer l'invite de commande dans le dossier, et exécuter "`python -m venv _virtual_env_`" (ici, _virtual_env_ = Django).
+3. Créer un environnement virtuel: lancer l'invite de commande dans le dossier, et exécuter `python -m venv _virtual_env_` (ici, _virtual_env_ = Django).
 4. Activer l'environnement virtuel: exécuter "`.\Django\Scripts\activate.bat`" (sous Windows) ou "`source ./Django/bin/activate`" (sous Unix/MacOS).
 5. Installer Django: exécuter "`python -m pip install Django`".
 6. Installer dotenv: exécuter "`python -m pip install dotenv`".
